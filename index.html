@@ -3,150 +3,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portofolio of a cybersecurity student">
-    <title>Travis | Cybersecurity Portofolio</title>
+    <title>My Personal Portfolio | ICB 3215</title>
+    <!-- Link to the single external CSS file -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!_ _ NAVIGATION BAR _ _>
-    ,<header>
+
+    <!-- Navigation Menu -->
+    <header>
         <nav class="navbar">
-            <a href="#home" class="logo">TRAVIS<span>.DEV</span></a>
-            <button class="menu-togggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-            <ul class="nav-links" id="nav-links"> <li><a href="#home"> HOME</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
-            <button id="theme-toggle" class="theme-button" aria-label="Switch colour theme"></button>
+            <a href="#home" class="logo">MyPortfolio</a>
+            
+            <!-- Mobile menu button (for JavaScript interactivity) -->
+            <button id="menu-btn" aria-label="Toggle navigation menu">☰</button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <!-- Dark/Light mode toggle button (optional JS interactive feature) -->
+                <li><button id="theme-toggle" type="button">Dark Mode</button></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <!_ _ HOME SECTION _ _>
-        <section id="home" class="hero"> <div class="hero-content"><p class="greeting">HELLO, WORLD! I'M</p>
-        <h1>Travis</h1><h2>Cybersecurity Student</h2>
-    <p class="hero-description">Iam passionate about cybersecurity, ethical hacking, networking and digital forensics. I enjoy learning how systems work and how to make them more secure</p>
-<div class="hero-button"><a href="#projects" class="btn secondary-btn">View my Projects</a>
-<a href="#contact" class="btn secondary btn">Contact Me</a>
-</div>
-</div>
-<div class="hero icon" aria-label="Cybersecurity illustratiion"><span aria-hidden="true"></span>
-</div>
-</section>
+        <!-- 1. HOME SECTION -->
+        <section id="home" class="section">
+            <div class="home-content">
+                <!-- Image includes descriptive alt text for accessibility -->
+                <h1>Hello, I'm Delick Matonda</h1>
+                <p>
+                    I am a computer security and forensic student passionate about web development, 
+                    networking, and building practical software solutions. Welcome to my personal portfolio.
+                </p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </section>
 
-<!_ _ ABOUT SECTION _ _>
-<section id="about" class="selection">
-    <h2 class="section-title">About Me</h2>
-    <p class="selection-intro">Alittle information about my education, interests and techinical abilities.</p>
-    <div class="about-content">
-        <div class="about-text">
-            <h3>Who am I?</h3>
-            <P>
-                Iam a university student pursuing computer Security and Forensics. Iam interested in understanding computer systems, indentifying security vulnerabilities and protecting digital information
-            </P>
-            <p>My learning journey includes linux administration, Python programming, computer networking nad digital forensivs investigation.</p>
-            <h3>Education</h3>
-            <p><strong>Institution:</strong>Jaramogi Oginga Odinga University of Science and Technology</p>
-            <p><strong>Programme:</strong>Computer security and Forensics</p>
-            <p><strong>Year</strong> year two</p>
-        </div>
-        <div class="skills">
-            <h3>Technical Skills</h3>
-            <div class="skill-list"><span>Linux</span>
-            <span>Python</span>
-            <span>Bash Scripting</span>
-            <span>Networking</span>
-            <span>Digital Forensics</span>
-            <span>Cybersecurity Fundamentals</span>
-            <span>Virtualization</span>
-            <span>HTML & CSS</span>
-        </div>
-        </div>
-    </div>
-</section>
-<!_ _ PROJECTS SECTION_ _>
-<section id="projects" class="section">
-    <h2 class="section-title">My Projects</h2>
-    <p class="section-intro">Practical projects and learning experiences from my cybersecurity journey.
-    </p>
-    <div class="project-container">
-        <article class="project-card">
-            <h3>Python Network Scanner</h3>
-            <p>A python learning project exploring socket programming, hostname resolution and Tcp connectivity checks.</p>
-            <span classs="project-tag">Python</span>
-            <a href="#" class="project-link">View Project</a>
-        </article>
-        <article class="project-card">
-            <h3>Passive Reconnaissance</h3>
-            <p> A passive reconnaisance study examining publicly available information about Safaricom withhin the permitted assessment scope</p>
-            <span class="project-tag">OSINT</span>
-            <a href="https://github.com/travis-hash-art/Safaricom-passive-reconnaissance-report"
-            target="_blank" rel="noopener noreferrer"
-            class="project_link">View project</a>
-        </article>
-        <article class="project-card">
-            <h3>Incident response lab</h3>
-            <p>Practical learning in digital forensic investigation including memory analysis and windows event log examination</p>
-            <a href="#" class="project-link">View Project</a>
-        </article>
-        <article class="project-card">
-            <h3>University group Project</h3>
-            <p>A collaborative academic project involving system analysis, design and teamwork.</p>
-            <span class="project-link">Teamwork</span>
-            <a href="#" clss="project-link">View Group Project</a>
-        </article>
-    </div>
-</section>
-<!_ _ CONTACT SECTION _ _>
-<section id="contact" class="section">
-    <h2 class="section-title">Contact Me</h2>
-    <p class="secton-intro">Have a project, opportunity or question? Feel free to get in touch.
-    </p>
-    <div class="contact-container">
-        <div class="contact-details">
-            <h3>Let's Connect</h3>
-            <p>Email:
-                <a href="mailto:travismisigo@gmail.com">
-                    travismisigo@gmail.com
-                </a>
-            </p>
-            <p>Github:
-                <a href="https://github.com/travis-hash-art"
-                target="_blank" rel="noopener noreferrer">My Github Profile</a>
-            </p>
-            <p>LinkedIn:
-                <a href="https://www.linkedin.com/"
-                target="_blank" rel="noopener noreferrer">My LinkedIn</a>
-            </p>
-        </div>
-        <form id="contact-form">
-            <div class="form-group">
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2">
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            
+            <div class="about-grid">
+                <div class="education">
+                    <h3>Education</h3>
+                    <ul>
+                        <li>
+                            <strong>Bachelor of Science in computer security and forensics</strong><br>in Jaramogi Oginga Odinga University of Science and Technology (JOOUST) — <em>Expected Graduation: [2028]</em>
+                        </li>
+                        <li>
+                            <strong>Kenya Certificate of Secondary Education (KCSE)</strong><br>
+                            Nyambaria School — <em>2022</em>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skills">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>HTML5, CSS3 &amp; JavaScript</li>
+                        <li>TCP/IP Network Administration</li>
+                        <li>Linux System Administration</li>
+                        <li>Git &amp; GitHub Version Control</li>
+                        <li>Database Management (SQL)</li>
+                    </ul>
+                </div>
             </div>
-            <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </section>
+
+        <!-- 3. PROJECTS SECTION -->
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- Required Group Project with Link -->
+                <article class="project-card">
+                    <h3>Group Project: [creating Group portfolio]</h3>
+                     <a href="https://github.com" target="_blank" rel="noopener">
+                        View Group Project on GitHub
+                    </a>
+                </article>
+
+                <!-- Individual Project 1 -->
+                <article class="project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>
+                        A responsive personal website built from scratch using semantic HTML, 
+                        custom CSS, and vanilla JavaScript, hosted on GitHub Pages.
+                    </p>
+                    <a href="https://github.com" target="_blank" rel="noopener">
+                        View Source Code
+                    </a>
+                </article>
+
+                <!-- Individual Project 2 -->
+                <article class="project-card">
+                    <h3>[Another Project Title]</h3>
+                    <p>
+                                    </p>
+                    <a href="https://github.com" target="_blank" rel="noopener">
+                        View Project
+                    </a>
+                </article>
             </div>
-            <div class="frorm-group">
-                <label for="message">Your Message</label>
-                <textarea id="message" name="message" placeholder="Write your message" required minlength="10"></textarea>
+        </section>
+
+        <!-- 4. CONTACT SECTION -->
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out for attachments, collaborations, or inquiries.</p>
+
+            <!-- Contact Form with explicit <label> tags for accessibility -->
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Delick Matonda" required>
+                    <span class="error-msg" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">email address:</label>
+                    <input type="email" id="email" name="email" placeholder="matondazablon@gmail.com" required>
+                    <span class="error-msg" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder=></textarea>
+                    <span class="error-msg" id="message-error"></span>
+                </div>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="form-status"></p>
+            </form>
+
+            <!-- Required Contact Links: Email, GitHub, and LinkedIn -->
+            <div class="social-links">
+                <p><strong>Direct Links:</strong></p>
+                <ul>
+                    <li>Email: <a href="mailto:matondazablon@.gmail.com">matondazablo@gmail.com</a></li>
+                    <li>GitHub: <a href="https://github.com" target="_blank" rel="noopener">github.com</a></li>
+                    <li>LinkedIn: <a href="https://linkedin.com" target="_blank" rel="noopener">linkedin.com</a></li>
+                </ul>
             </div>
-            <button type="submit" class="btn primary-btn">Send Message</button>
-            <p id="form-status" role="status" aria-live="polite"></p>
-        </form>
-    </div>
-</section>
+        </section>
     </main>
 
-    <!_ _ FOOTER_ _>
     <footer>
-        <p>
-            &copy; 2026 Travis. All Rights Reserved.
-        </p>
-        <p>Built with HTML, CSS and JavaScript.
-        </p>
+        <p>&copy; 2026 Delick Zablon Matonda. Hosted on GitHub Pages.</p>
     </footer>
 
+    <!-- Link to external JavaScript file for form validation and interactivity -->
     <script src="script.js"></script>
-
 </body>
 </html>
